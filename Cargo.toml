@@ -34,7 +34,7 @@ exclude = ["/.*"]
 indenter = "0.3.3"
 log = "0.4.27"
 mime = "0.3.17"
-parse_link_header = { version = "0.4.0", features = ["url"] }
+parse_link_header = { version = "0.5.0", features = ["url"] }
 serde.workspace = true
 serde_json.workspace = true
 thiserror = "2.0.12"
